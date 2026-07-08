@@ -9,6 +9,14 @@
   --color-muted: #9ca0b0;
   --color-body: #4a4f63;
 
+  --color-alert-muted: #8a8a8a;
+  --color-success-text: #27500a;
+  --color-success-bg: #eaf3de;
+  --color-danger-text: #791f1f;
+  --color-danger-bg: #fcebeb;
+  --color-chip-text: #5f5e5a;
+  --color-chip-bg: #f1efe8;
+
   --font-heading: "DM Sans", ui-sans-serif, system-ui, sans-serif;
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
 }
@@ -63,6 +71,39 @@
   from {
     opacity: 0;
     transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes widget-scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes badge-tick {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes sheet-slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
   }
   to {
     opacity: 1;
